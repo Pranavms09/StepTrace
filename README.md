@@ -299,19 +299,4 @@ gantt
 
 ---
 
-## Team
-
-| Name | Role |
-| --- | --- |
-| Pranav Suryawanshi | _to be filled_ |
-| Roshani Singh | _to be filled_ |
-
----
-
-## Links
-
-- **Live app:** _added on 5 December_
-- **Demo video:** _added on 5 December_
-- **Kaggle writeup:** [StepTrace: Video-to-Bench Repair Guide](https://www.kaggle.com/competitions/build-with-gemini-pune-metro-edition/writeups/steptrace-video-to-bench-repair-guide)
-
 Built for **#BuildwithGemini** with GDG Pune.
